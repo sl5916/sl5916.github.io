@@ -13,3 +13,12 @@ In this project, I analyze the prices of 53,940 diamonds to investigate how diam
 I use pandas and the Python standard library to calculate the mean, median, and mode, and create a text-based bar chart to visualize the price distribution.
 
 [View Project 1](./project_1.ipynb)
+
+
+### Project 2: Inflation and Unemployment in the United States (2010–2024)
+
+This project examines the relationship between inflation and unemployment in the United States using two datasets from the Federal Reserve Bank of St. Louis.
+
+I use pandas to calculate inflation rates and merge the datasets, then create an interactive scatter plot using Plotly Express to explore the relationship between these two economic indicators.
+
+[View Project 2](./project-2/)
