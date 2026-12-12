@@ -22,3 +22,12 @@ This project examines the relationship between inflation and unemployment in the
 I use pandas to calculate inflation rates and merge the datasets, then create an interactive scatter plot using Plotly Express to explore the relationship between these two economic indicators.
 
 [View Project 2](./project-2/)
+
+
+### Project 3: Changes in Atmospheric CO₂ Growth
+
+This project examines whether atmospheric CO₂ concentrations increased faster between 2000 and 2024 than between 1960 and 1979, using monthly data from NOAA's Mauna Loa Observatory.
+
+I use pandas to calculate annual CO₂ averages, compare growth rates across two historical periods, and examine seasonal patterns. The results are presented using Plotly Express.
+
+[View Project 3](./project-3/)
